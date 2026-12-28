@@ -1,0 +1,28 @@
+@import "tailwindcss";
+@import "@fontsource-variable/hanken-grotesk";
+
+@theme {
+  --font-sans: "Hanken Grotesk Variable", system-ui, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  --color-deep: #071b30;      /* page */
+  --color-sea: #0b2642;       /* panels */
+  --color-rise: #12365a;      /* raised, hover */
+  --color-edge: #1f4468;      /* rules */
+  --color-control: #5a83a8;   /* borders of inputs and buttons */
+  --color-mist: #b3cae0;      /* secondary text */
+  --color-sky: #8fd3ff;       /* what agents do, and primary actions */
+  --color-signal: #ff5c8a;    /* needs a person */
+}
+
+@layer base {
+  :root { color-scheme: dark; }
+  body { @apply bg-deep font-sans text-[15px] leading-normal text-white antialiased; }
+  button, select, [role="slider"] { cursor: pointer; }
+  button:disabled { cursor: default; }
+  :focus-visible { outline: 2px solid var(--color-sky); outline-offset: 2px; }
+  * { scrollbar-width: thin; scrollbar-color: var(--color-control) transparent; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}

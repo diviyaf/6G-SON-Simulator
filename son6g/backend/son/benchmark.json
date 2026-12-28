@@ -1,0 +1,197 @@
+{
+ "seeds": 20,
+ "minutes": 10,
+ "measured_s": 200,
+ "results": {
+  "steady": {
+   "label": "Steady day",
+   "changes": {
+    "verified": 138,
+    "verifying": 10
+   },
+   "health": {
+    "off": 90.9,
+    "on": 94.9
+   },
+   "coverage_pct": {
+    "off": 98.4,
+    "on": 97.6
+   },
+   "served_pct": {
+    "off": 93.9,
+    "on": 95.7
+   },
+   "immersive_pct": {
+    "off": 91.8,
+    "on": 95.0
+   },
+   "ho_fail_pct": {
+    "off": 2.1,
+    "on": 2.1
+   },
+   "energy_kw": {
+    "off": 17.2,
+    "on": 16.1
+   }
+  },
+  "outage": {
+   "label": "Radio failure",
+   "changes": {
+    "verified": 246,
+    "verifying": 23,
+    "rolled_back": 3
+   },
+   "health": {
+    "off": 84.0,
+    "on": 91.7
+   },
+   "coverage_pct": {
+    "off": 97.7,
+    "on": 97.3
+   },
+   "served_pct": {
+    "off": 89.1,
+    "on": 94.4
+   },
+   "immersive_pct": {
+    "off": 86.5,
+    "on": 93.3
+   },
+   "ho_fail_pct": {
+    "off": 2.1,
+    "on": 2.1
+   },
+   "energy_kw": {
+    "off": 16.7,
+    "on": 17.2
+   }
+  },
+  "crowd": {
+   "label": "Arena event",
+   "changes": {
+    "verified": 171,
+    "verifying": 18,
+    "rolled_back": 14
+   },
+   "health": {
+    "off": 57.7,
+    "on": 74.4
+   },
+   "coverage_pct": {
+    "off": 98.7,
+    "on": 96.3
+   },
+   "served_pct": {
+    "off": 72.3,
+    "on": 85.6
+   },
+   "immersive_pct": {
+    "off": 71.9,
+    "on": 83.8
+   },
+   "ho_fail_pct": {
+    "off": 2.0,
+    "on": 2.0
+   },
+   "energy_kw": {
+    "off": 18.0,
+    "on": 18.6
+   }
+  },
+  "night": {
+   "label": "Night",
+   "changes": {
+    "verified": 101,
+    "verifying": 5
+   },
+   "health": {
+    "off": 96.2,
+    "on": 98.2
+   },
+   "coverage_pct": {
+    "off": 98.6,
+    "on": 97.1
+   },
+   "served_pct": {
+    "off": 98.6,
+    "on": 97.1
+   },
+   "immersive_pct": {
+    "off": 98.5,
+    "on": 97.1
+   },
+   "ho_fail_pct": {
+    "off": 2.1,
+    "on": 2.1
+   },
+   "energy_kw": {
+    "off": 10.3,
+    "on": 7.8
+   }
+  },
+  "newsite": {
+   "label": "New cell",
+   "changes": {
+    "verified": 159,
+    "verifying": 14
+   },
+   "health": {
+    "off": 90.6,
+    "on": 95.0
+   },
+   "coverage_pct": {
+    "off": 98.4,
+    "on": 97.7
+   },
+   "served_pct": {
+    "off": 93.9,
+    "on": 96.0
+   },
+   "immersive_pct": {
+    "off": 91.8,
+    "on": 95.1
+   },
+   "ho_fail_pct": {
+    "off": 2.5,
+    "on": 2.1
+   },
+   "energy_kw": {
+    "off": 17.3,
+    "on": 16.3
+   }
+  },
+  "badconfig": {
+   "label": "Bad config push",
+   "changes": {
+    "verified": 155,
+    "rejected_by_twin": 2,
+    "verifying": 7,
+    "rolled_back": 5
+   },
+   "health": {
+    "off": 63.0,
+    "on": 94.6
+   },
+   "coverage_pct": {
+    "off": 97.4,
+    "on": 97.5
+   },
+   "served_pct": {
+    "off": 87.2,
+    "on": 95.5
+   },
+   "immersive_pct": {
+    "off": 84.2,
+    "on": 94.6
+   },
+   "ho_fail_pct": {
+    "off": 11.9,
+    "on": 2.2
+   },
+   "energy_kw": {
+    "off": 17.4,
+    "on": 16.1
+   }
+  }
+ }
+}
