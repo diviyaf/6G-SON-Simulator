@@ -1,0 +1,20 @@
+[project]
+name = "son6g"
+version = "0.2.0"
+description = "Self-organizing 6G radio network that AI agents operate (prototype)"
+requires-python = ">=3.11"
+dependencies = ["fastapi>=0.168,<1", "uvicorn[standard]>=0.58,<1", "numpy>=2.1", "mcp>=2.4,<3", "anthropic>=2.25,<3"]
+
+[project.optional-dependencies]
+dev = ["pytest>=9", "httpx>=0.29"]
+
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["son"]
+package-data = { son = ["benchmark.json"] }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
